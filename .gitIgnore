@@ -2,3 +2,6 @@
 /dist
 /src/db/migrations  
 /src/db/seeds   
+ .env
+
+ 
